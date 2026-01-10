@@ -1,0 +1,4 @@
+config:
+  hidden_size: 64
+  lr: 0.001313656378688847
+  num_layers: 1

@@ -1,0 +1,2 @@
+2026-01-05 16:29:12.769 | ERROR    | app.api.main:load_assets:29 - Erro ao carregar artefactos: The provided filename src/app/model/model_trace.pt does not exist
+2026-01-05 16:34:06.622 | ERROR    | app.api.main:load_assets:29 - Erro ao carregar artefactos: The provided filename app/model/model_trace.pt does not exist
